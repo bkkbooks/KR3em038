@@ -17,13 +17,13 @@ metadata:
     short: jc
 assets:
   parts:
-  - {seq: 0, filename: KR3em038_000-jc.yaml, hash: 'sha256:cee7380b1908d40367b0941645a1f9aa34642b52d2b4f31951e5760dc5afeb96'}
+  - {seq: 0, filename: KR3em038_000-jc.yaml, hash: 'sha256:8c677ef970219ac3e1faa67b2b5268619c658dfb5c647a4e81d584126b98eff7'}
   - {seq: 1, filename: KR3em038_001-jc.yaml, hash: 'sha256:8f5a72a1235b4b29e3e407c36081c71b76ea5d16c6e109308996fc49726df74b'}
   - {seq: 2, filename: KR3em038_002-jc.yaml, hash: 'sha256:b1102e9d0839658cecf95460a4a1884fc0617c71fdbe124c8c10d34cadff1969'}
   - {seq: 3, filename: KR3em038_003-jc.yaml, hash: 'sha256:ee0cade9b3c0a8bfa028317cdf9f547ade29ca0ad0290f9a6f513ef48bd9207e'}
   - {seq: 4, filename: KR3em038_004-jc.yaml, hash: 'sha256:d72670b6b13b714998a5434ca645ec2c085725cefc64fa643243a2eb2666c333'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3em038_000-jc.markers.yaml, hash: 'sha256:e23f2f785952b7905859a3e25c000a8a22acbe790fd28773ad9d3a01caa92419'}
+  - {seq: 0, role: markers, filename: assets/KR3em038_000-jc.markers.yaml, hash: 'sha256:9bb0ac02f379c07379c8070c92b0978a62835cbbe0c2f5b70dfb224ddf8f8157'}
   - {seq: 1, role: markers, filename: assets/KR3em038_001-jc.markers.yaml, hash: 'sha256:989bf7b394c70a58d9b3d88dc49060b460b20881267b1ba9a71aa9838d02d79f'}
   - {seq: 2, role: markers, filename: assets/KR3em038_002-jc.markers.yaml, hash: 'sha256:82001aa3733f5dec4a1a4c74f7de1d0839bb95ecbbb505048f7a40e96ba2f0a9'}
   - {seq: 3, role: markers, filename: assets/KR3em038_003-jc.markers.yaml, hash: 'sha256:35f1f98521d41bfd65fe97e4710d6f3460cf2fb7f704a4162d3ec2e3d9261446'}
@@ -33,7 +33,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3em038_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 759
   label: 序
@@ -43,7 +43,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3em038_jc_000-d3.h1s1
     span:
-    - front
+    - body
     - 759
     - 1239
   label: 序
@@ -53,7 +53,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3em038_jc_000-d4.h1s1
     span:
-    - front
+    - body
     - 1239
     - 1536
   label: 自序
@@ -64,8 +64,8 @@ table_of_contents:
     marker_id: KR3em038_jc_000-d5.h1s1
     span:
     - body
-    - 0
-    - 108
+    - 1536
+    - 1644
   label: 詩
   type: section
   level: 1
@@ -409,4 +409,4 @@ table_of_contents:
   label: 前賢條治
   type: section
   level: 2
-hash: sha256:65390ee66dbc3307b1945d0aa340cf87a3f3ed831022858d59e28b7174d9ab4e
+hash: sha256:a7020b413cd52f8e19af1fcd10acfe74049ffc26480ba8c4294e907ccc94fe8f
